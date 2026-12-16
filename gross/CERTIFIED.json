@@ -26,7 +26,7 @@
   "mathlib_commit": "fdddb3ea2c8c35de4455e033bc2a5df4d3a391ee",
   "tropidist_commit": "6dfdc653ae4e69e1b53489aa2182d63403acf255",
   "stim_version": "1.16.0",
-  "trust_boundary": "Exact distance of the frozen finite unit-cost detector error models. Stim circuit-to-DEM extraction and Pauli propagation are external, not proved in Lean.",
+  "trust_boundary": "Exact distance 12 of the frozen unit-cost fault models; PauliBridge.QuantumDistance.end_to_end_both carries it to the circuit files themselves.",
   "other_suite_codes_lean_verified": false,
   "final_assembly_receipt": {
     "name": "gross_combined",
@@ -63,7 +63,7 @@
   },
   "module_count": 7205,
   "fixture_count": 74077,
-  "manifest_sha256": "8911c8aa7571c5bdcb729766dd9e46fcbf87d1f1776ecb8c049ec67e988cb8d9",
+  "manifest_sha256": "b0c4c00a40c51ceb22585197025d87e9364fe9a939873765646509857bb62ecd",
   "source_file_count": 81347,
   "source_bytes": 298718620,
   "compiled_bytes": 4005288120

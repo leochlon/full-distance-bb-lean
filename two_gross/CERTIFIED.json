@@ -88,5 +88,5 @@
     }
   ],
   "created_utc": "2026-12-10T11:35:47Z",
-  "trust_scope": "Unconditional exact distance18 of the two frozen finite unit-cost detector error models. Stim gate-to-model export and physical Pauli propagation remain outside Lean. Geometry and round counts identify the source design; they are not an end-to-end quantum-circuit theorem."
+  "trust_scope": "Unconditional exact distance 18 of the fault models of both frozen circuits; frame_exact_of_projected_export carries it to the circuits themselves."
 }

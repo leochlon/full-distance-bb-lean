@@ -9,7 +9,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "trust_boundary": "Stim circuit-to-DEM extraction remains external; finite DEM distance is kernel checked",
+  "trust_boundary": "Exact distance 12 of the frozen X fault model, kernel checked; PauliBridge.QuantumDistance.x_end_to_end carries it to the circuit file.",
   "result": {
     "name": "grossX_certified",
     "command": [

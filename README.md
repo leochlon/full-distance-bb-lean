@@ -33,7 +33,9 @@ theorem exact_distance_both :
 
 ## Two-gross code, distance 18
 
-The $[[288,12,18]]$ two-gross code on 576 qubits, 512 CNOT layers, 18 noisy rounds. Exact distance 18 for both fault models Stim exports, 268,942 (X) and 267,146 (Z) columns.
+The $[[288,12,18]]$ two-gross code on 576 qubits, 512 CNOT layers, 18 noisy rounds, X and Z memory. As for the gross code, Lean reads each circuit file as bytes, parses it and runs it through its quantum semantics. Each of the 1,287,936 physical alternatives of each circuit maps to exactly one column of its fault model, or to no effect, keeping its logical effect, and `frame_exact_of_projected_export` carries distance 18 to the circuit itself.
+
+Exact distance 18 of both fault models, 268,942 (X) and 267,146 (Z) columns:
 
 ```lean
 theorem exact_distance_both : ExactDistance RawX.model 18 ∧ ExactDistance RawZ.model 18
