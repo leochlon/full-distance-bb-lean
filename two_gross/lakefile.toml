@@ -1,0 +1,14 @@
+name = "two_gross_certification"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fdddb3ea2c8c35de4455e033bc2a5df4d3a391ee"
+
+[[lean_lib]]
+name = "LeanBB"
+moreLeanArgs = ["-s", "131072"]
+
+[[lean_lib]]
+name = "TwoGross512"
+moreLeanArgs = ["-s", "131072"]

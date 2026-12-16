@@ -1,0 +1,46 @@
+{
+  "timestamp": 1796862241.3775964,
+  "theorem": "LeanBB.GrossZCertified.exact_distance",
+  "distance": 12,
+  "model": "frozen full gross Z detector-error model: 44352 fault columns, 1728 detectors, 12 logical observables",
+  "basis": "Z",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "trust_boundary": "Stim circuit-to-DEM extraction remains external; finite DEM distance is kernel checked",
+  "result": {
+    "name": "grossZ_certified",
+    "command": [
+      "/usr/bin/time",
+      "-v",
+      "/opt/lean4/bin/lean",
+      "-j1",
+      "-s",
+      "131072",
+      "-o",
+      "LeanBB/GrossZCertified.olean",
+      "LeanBB/GrossZCertified.lean"
+    ],
+    "requested_command": [
+      "/usr/bin/time",
+      "-v",
+      "/opt/lean4/bin/lake",
+      "env",
+      "lean",
+      "-j1",
+      "-s",
+      "131072",
+      "-o",
+      "LeanBB/GrossZCertified.olean",
+      "LeanBB/GrossZCertified.lean"
+    ],
+    "start": 1796862205.0048575,
+    "running": false,
+    "environment_cache_sha256": "656471b2ae068e55eab77d532f8d4cfbe611c0bef0760475f9894ae2757fe790",
+    "pid": 2122954,
+    "exit_code": 0,
+    "elapsed_seconds": 36.3665931224823
+  }
+}

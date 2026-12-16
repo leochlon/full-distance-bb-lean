@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "Full-distance syndrome extraction for the gross and two-gross codes, in Lean"
+authors:
+  - family-names: Chlon
+    given-names: Margaret
+    affiliation: "Hassana Labs"
+  - family-names: Chlon
+    given-names: Leon
+    affiliation: "Hassana Labs"
+date-released: 2026-12-16
+license: CC-BY-NC-4.0
+preferred-citation:
+  type: article
+  title: "Proof-Gated Agents Discover Full-Distance Quantum Error-Correction Circuits"
+  authors:
+    - family-names: Chlon
+      given-names: Margaret
+      affiliation: "Hassana Labs"
+    - family-names: Chlon
+      given-names: Leon
+      affiliation: "Hassana Labs"
+  year: 2026

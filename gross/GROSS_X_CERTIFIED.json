@@ -1,0 +1,36 @@
+{
+  "timestamp": 1796861515.6717973,
+  "theorem": "LeanBB.GrossXCertified.exact_distance",
+  "distance": 12,
+  "model": "frozen full gross X detector-error model: 44352 fault columns, 1728 detectors, 12 logical observables; six noisy rounds",
+  "basis": "X",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "trust_boundary": "Stim circuit-to-DEM extraction remains external; finite DEM distance is kernel checked",
+  "result": {
+    "name": "grossX_certified",
+    "command": [
+      "/usr/bin/time",
+      "-v",
+      "/opt/lean4/bin/lake",
+      "env",
+      "lean",
+      "-j1",
+      "-s",
+      "131072",
+      "-o",
+      "LeanBB/GrossXCertified.olean",
+      "LeanBB/GrossXCertified.lean"
+    ],
+    "start": 1796861084.1868825,
+    "running": false,
+    "pid": 2023277,
+    "exit_code": 0,
+    "elapsed_seconds": 40.008952379226685
+  },
+  "circuit_sha256": "499213d69c0d5fadaefb9ce447d697aca5062c21babcfebec9c2cbe0fc37fe91",
+  "lean_source_sha256": "12f39438d87721681ece903432355ea0a38f077bba8c0a97b9af9a3e4920cd0a"
+}

@@ -1,0 +1,92 @@
+{
+  "status": "kernel_verified",
+  "theorem": "TwoGross512.Certified.exact_distance_both",
+  "distance": 18,
+  "bases": [
+    "X",
+    "Z"
+  ],
+  "design_qubits": 576,
+  "design_total_layers": 512,
+  "design_noisy_rounds": 18,
+  "full_model_columns": {
+    "X": 268942,
+    "Z": 267146
+  },
+  "detectors_per_basis": 15552,
+  "logical_observables_per_basis": 12,
+  "circuit_sha256": {
+    "X": "3ca529f3877037a5bb3058a9e1f97c67a44f022dfcf53b2962a77b7d946b0643",
+    "Z": "3672a5c7f359bf5718f89c5cc1b77b4922ce6c4b493b306c8f39ae6bdb6eb179"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "module_count": 4685,
+  "fixture_count": 46391,
+  "lean_version": "4.27.0-rc1",
+  "lean_commit": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+  "mathlib_commit": "fdddb3ea2c8c35de4455e033bc2a5df4d3a391ee",
+  "snapshot": "frozen/20261210T112955Z",
+  "manifest_sha256": "adadc6241acddf2517302258a8204a32363689478a6c878a231eea0ae21febc4",
+  "final_assembly": [
+    {
+      "module": "TwoGross512.CompactXCertified",
+      "command": [
+        "/opt/lean4/bin/lean",
+        "-j1",
+        "-s",
+        "131072",
+        "-o",
+        "frozen/20261210T112955Z/lib/TwoGross512/CompactXCertified.olean",
+        "frozen/20261210T112955Z/source/TwoGross512/CompactXCertified.lean"
+      ],
+      "exit_code": 0,
+      "source_sha256": "55b0e4abb065bd20b0bfcd21ca44e5bfcc2fb76dd29dad6c9a7653464f9bf10b",
+      "wall_seconds": 7.436783790588379,
+      "cpu_seconds": 7.413016,
+      "log": "frozen/20261210T112955Z/logs/TwoGross512.CompactXCertified.log",
+      "object_sha256": "2b9f51ff4f135a7aad088de27fd1d6ea461a37e5cc62e06b24879f8851863f46"
+    },
+    {
+      "module": "TwoGross512.CompactZCertified",
+      "command": [
+        "/opt/lean4/bin/lean",
+        "-j1",
+        "-s",
+        "131072",
+        "-o",
+        "frozen/20261210T112955Z/lib/TwoGross512/CompactZCertified.olean",
+        "frozen/20261210T112955Z/source/TwoGross512/CompactZCertified.lean"
+      ],
+      "exit_code": 0,
+      "source_sha256": "7e1181c84b2c03426d22d7a3096cfa2968e2899732409487fd2777885fec2127",
+      "wall_seconds": 7.585239887237549,
+      "cpu_seconds": 7.554353,
+      "log": "frozen/20261210T112955Z/logs/TwoGross512.CompactZCertified.log",
+      "object_sha256": "0add9efc96738d5e9af32ac3d08843ea095bbd3733c96e689c70fc0111407b39"
+    },
+    {
+      "module": "TwoGross512.Certified",
+      "command": [
+        "/opt/lean4/bin/lean",
+        "-j1",
+        "-s",
+        "131072",
+        "-o",
+        "frozen/20261210T112955Z/lib/TwoGross512/Certified.olean",
+        "frozen/20261210T112955Z/source/TwoGross512/Certified.lean"
+      ],
+      "exit_code": 0,
+      "source_sha256": "8bc3c36ae9de13be2bb7fc06262840c7afedaaadccb9432865f50c10afc12825",
+      "wall_seconds": 41.531875133514404,
+      "cpu_seconds": 41.457652,
+      "log": "frozen/20261210T112955Z/logs/TwoGross512.Certified.log",
+      "object_sha256": "2b936b795536d578479246a8c5d338ca27d585524b2003d91033090fe6b6efc9"
+    }
+  ],
+  "created_utc": "2026-12-10T11:35:47Z",
+  "trust_scope": "Unconditional exact distance18 of the two frozen finite unit-cost detector error models. Stim gate-to-model export and physical Pauli propagation remain outside Lean. Geometry and round counts identify the source design; they are not an end-to-end quantum-circuit theorem."
+}

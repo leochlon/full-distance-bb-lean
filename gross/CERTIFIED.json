@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "created_utc": "2026-12-10T00:25:48Z",
+  "status": "kernel_verified",
+  "theorem": "LeanBB.GrossCertified.exact_distance_both",
+  "distance": 12,
+  "bases": [
+    "X",
+    "Z"
+  ],
+  "noisy_rounds": 6,
+  "fault_columns_per_basis": 44352,
+  "detectors_per_basis": 1728,
+  "logical_observables_per_basis": 12,
+  "circuit_sha256": {
+    "X": "499213d69c0d5fadaefb9ce447d697aca5062c21babcfebec9c2cbe0fc37fe91",
+    "Z": "fbfce213187535891d259c13d7c586227fed6c88f779516714b667ca0a98ceb4"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_version": "4.27.0-rc1",
+  "lean_commit": "2fcce7258eeb6e324366bc25f9058293b04b7547",
+  "mathlib_commit": "fdddb3ea2c8c35de4455e033bc2a5df4d3a391ee",
+  "tropidist_commit": "6dfdc653ae4e69e1b53489aa2182d63403acf255",
+  "stim_version": "1.16.0",
+  "trust_boundary": "Exact distance of the frozen finite unit-cost detector error models. Stim circuit-to-DEM extraction and Pauli propagation are external, not proved in Lean.",
+  "other_suite_codes_lean_verified": false,
+  "final_assembly_receipt": {
+    "name": "gross_combined",
+    "command": [
+      "/usr/bin/time",
+      "-v",
+      "/opt/lean4/bin/lean",
+      "-j1",
+      "-s",
+      "131072",
+      "-o",
+      "LeanBB/GrossCertified.olean",
+      "LeanBB/GrossCertified.lean"
+    ],
+    "requested_command": [
+      "/usr/bin/time",
+      "-v",
+      "/opt/lean4/bin/lake",
+      "env",
+      "lean",
+      "-j1",
+      "-s",
+      "131072",
+      "-o",
+      "LeanBB/GrossCertified.olean",
+      "LeanBB/GrossCertified.lean"
+    ],
+    "start": 1796862279.5402734,
+    "running": false,
+    "environment_cache_sha256": "656471b2ae068e55eab77d532f8d4cfbe611c0bef0760475f9894ae2757fe790",
+    "pid": 2124237,
+    "exit_code": 0,
+    "elapsed_seconds": 24.340173482894897
+  },
+  "module_count": 7205,
+  "fixture_count": 74077,
+  "manifest_sha256": "8911c8aa7571c5bdcb729766dd9e46fcbf87d1f1776ecb8c049ec67e988cb8d9",
+  "source_file_count": 81347,
+  "source_bytes": 298718620,
+  "compiled_bytes": 4005288120
+}
